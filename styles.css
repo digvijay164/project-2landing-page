@@ -157,3 +157,9 @@ body {
 .page>.text-3>h1{
     font-size: 70px;
 }
+canvas{
+    max-height: 100vh;
+    max-width: 100%;
+    position: relative;
+    z-index: 999;
+}
