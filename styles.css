@@ -161,5 +161,5 @@ canvas{
     max-height: 100vh;
     max-width: 100%;
     position: relative;
-    z-index: 999;
+    z-index: 9999;
 }
